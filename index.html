@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+<div class="gameContainer">
+    <div class="title-section">
+        <h1>Welcome to tic tac my Tic Tac Toe</h1>
+        <div class="game-turn-details-container">
+            <span class="turn-details">Turn for X</span>
+            <button class="reset"><b>Reset</b></button>
+        </div>
+    </div>
+    <div class="actual-game-container">
+      <div class="game-row">
+        <div class="box box-left box-Top"></div>
+        <div class="box box-Top"></div>
+        <div class="box box-right box-Top"></div>
+      </div> 
+      <div class="game-row">
+        <div class="box box-left"></div>
+        <div class="box "></div>
+        <div class="box box-right"></div>
+      </div> 
+      <div class="game-row">
+        <div class="box box-left box-buttom"></div>
+        <div class="box box-buttom"></div>
+        <div class="box box-right box-buttom"></div>
+      </div>  
+    </div>
+</div>
+<div class="Model">
+  <div class="model-content">
+   <h2 class="winmsgcontent">Player x Win ✨✨</h2>
+   <button class="playagain"><b>Play-Again</b></button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
